@@ -1,0 +1,19 @@
+# Packaged releases
+*.7z
+*.zip
+*.rar
+
+# Creation Kit / xEdit backups and logs
+*.bak
+*.log
+*Backups/
+
+# Editor and OS files
+.vs/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Build output
+build/
