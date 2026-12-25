@@ -17,3 +17,8 @@ desktop.ini
 
 # Build output
 build/
+
+# xmake
+.xmake/
+vsxmake*/
+compile_commands.json
