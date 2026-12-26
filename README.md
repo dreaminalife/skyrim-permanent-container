@@ -10,7 +10,16 @@ A Skyrim Special Edition mod. Choose any container in the world and make it perm
 - [SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604)
 - [Address Library for SKSE Plugins](https://www.nexusmods.com/skyrimspecialedition/mods/32444)
 
+Use the versions of these that match your game.
+
 You can add it to an existing save.
+
+## Game versions
+
+- **1.6.640:** tested in the game.
+- **1.5.x, other 1.6 versions, 1.7.99 and 1.7.104:** expected to work, not tested in the game. Going by the Address Library, what the mod uses is there in each of them, except 1.6.678 (Epic Games Store), which couldn't be checked.
+- **VR:** untested. It also needs the VR versions of the requirements, and Skyrim VR ESL Support.
+- **The original 2011 Skyrim:** not supported.
 
 ## Using it
 
