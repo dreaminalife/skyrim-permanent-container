@@ -2,7 +2,7 @@
 
 A Skyrim Special Edition mod. Choose any container in the world and make it permanent, so what you store in it is never lost when the area resets.
 
-**Status:** early version, not tested in the game yet. Don't trust it with anything you can't lose.
+**Status:** early version. The basic test passed on Skyrim 1.6.640: a permanent barrel kept its contents through an area reset, after saving and restarting the game.
 
 ## Requirements
 
