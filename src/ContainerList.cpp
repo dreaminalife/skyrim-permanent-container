@@ -49,7 +49,7 @@ namespace
 
     void WriteText(SKSE::SerializationInterface* a_save, const std::string& a_text)
     {
-        const auto length = std::min(static_cast<std::uint32_t>(a_text.size()), MAX_TEXT);
+        const auto length = (std::min)(static_cast<std::uint32_t>(a_text.size()), MAX_TEXT);  // In brackets, since Windows has a macro named min
         a_save->WriteRecordData(length);
         if (length > 0) {
             a_save->WriteRecordData(a_text.data(), length);
