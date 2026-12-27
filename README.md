@@ -53,4 +53,16 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1 -Version 0.2.0
 
 Pass `-GamePath` and `-SkyUIPath` if yours are in other folders. The zip ends up in `build`.
 
-The DLL includes [CommonLibSSE-NG](https://github.com/alandtse/CommonLibVR) (`lib/commonlibsse-ng`), which is GPL-3.0 with a modding exception, so the DLL is distributed under those terms.
+## License
+
+Copyright (C) 2026 dreaminalife
+
+Permanent Container is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+The full license is in `LICENSE.txt`, and at <https://www.gnu.org/licenses/gpl-3.0.html>. It covers the whole mod: the DLL, the scripts and the plugin file. As additional permission under section 7 of the GPL, the exceptions of CommonLibSSE-NG apply to this mod too. They're in `THIRD-PARTY-NOTICES.txt`.
+
+The source code is at <https://github.com/dreaminalife/skyrim-permanent-container>.
+
+The DLL includes [CommonLibSSE-NG](https://github.com/alandtse/CommonLibSSE-NG) (`lib/commonlibsse-ng`), which is GPL-3.0-or-later with those exceptions. The notices of the other libraries in it are in `THIRD-PARTY-NOTICES.txt` too.

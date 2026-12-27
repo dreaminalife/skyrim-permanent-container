@@ -56,6 +56,10 @@ Copy-Item "$Repo\PermanentContainer.esp" $Stage
 New-Item -ItemType Directory -Force "$Stage\SKSE\Plugins" | Out-Null
 Copy-Item $Dll "$Stage\SKSE\Plugins\"
 
+# The GPL requires the license and the notices to come with the download
+Copy-Item "$Repo\LICENSE.txt", "$Repo\THIRD-PARTY-NOTICES.txt" $Stage
+Copy-Item "$Repo\README.md" "$Stage\README.txt"
+
 # Not Compress-Archive: Windows PowerShell's writes backslashes into the paths, which some tools can't read
 Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
 $archive = [IO.Compression.ZipFile]::Open($Zip, "Create")
